@@ -1,0 +1,19 @@
+[project]
+name = "series-tiempo-prophet"
+version = "0.1.0"
+description = "Clase 5 · Prophet — Análisis de Series de Tiempo, Pontificia Universidad Javeriana Cali"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "prophet>=1.1.5",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.3",
+    "optuna>=3.0",
+    "ipykernel>=6.0",
+]
+
+[tool.uv]
+package = false
